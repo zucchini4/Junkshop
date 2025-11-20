@@ -1,0 +1,7 @@
+ADMIN:		InvManager:
+admin		userInv01
+123		123
+
+Cashier:
+cashier2
+123456
